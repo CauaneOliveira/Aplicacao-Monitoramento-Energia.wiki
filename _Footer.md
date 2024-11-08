@@ -3,4 +3,4 @@
 * Co-Orientador: Helio Lourenço Esperidião Ferreira
 * Cauane Oliveira: @CauaneOliveira
 * Giovana Zucareli: @GiovanaZucareli
-* Talitha Carvalho:
+* Talitha Carvalho: @talicarvalho
